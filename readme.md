@@ -30,7 +30,7 @@ cf-tunnel-node/
 1. **Clone this repo**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cf-tunnel-node.git
+git clone https://github.com/zcodeSolid/nodejs-cloudflare-tunnel.git
 cd cf-tunnel-node
 ```
 
